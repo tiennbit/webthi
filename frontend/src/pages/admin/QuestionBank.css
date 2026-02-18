@@ -1,0 +1,46 @@
+.question-bank-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.question-bank-page .page-header {
+    background: #fff;
+    padding: 20px 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.question-bank-page .page-header h2 {
+    margin: 0 0 4px 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.question-bank-page .subject-stat {
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.question-bank-page .filter-card {
+    border-radius: 8px;
+}
+
+.question-bank-page .table-card {
+    border-radius: 8px;
+}
+
+.question-bank-page .table-card .ant-card-body {
+    padding: 0;
+}
+
+.question-bank-page .ant-table-thead>tr>th {
+    background: #fafafa !important;
+    font-weight: 600;
+    color: #595959;
+}
+
+.question-detail {
+    padding: 16px 0;
+}

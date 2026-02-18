@@ -1,0 +1,47 @@
+.exam-management-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.exam-management-page .page-header {
+    background: #fff;
+    padding: 20px 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.exam-management-page .page-header h2 {
+    margin: 0 0 4px 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.exam-management-page .exam-stat {
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.exam-management-page .filter-card {
+    border-radius: 8px;
+}
+
+.exam-management-page .table-card {
+    border-radius: 8px;
+}
+
+.exam-management-page .table-card .ant-card-body {
+    padding: 0;
+}
+
+.exam-management-page .ant-table-thead>tr>th {
+    background: #fafafa !important;
+    font-weight: 600;
+    color: #595959;
+}
+
+.config-step,
+.confirm-step {
+    padding: 8px 0;
+}

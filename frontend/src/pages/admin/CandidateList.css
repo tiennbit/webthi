@@ -1,0 +1,76 @@
+.candidate-list-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.candidate-list-page .page-header {
+    background: #fff;
+    padding: 20px 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.candidate-list-page .page-header h2 {
+    margin: 0 0 4px 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #262626;
+}
+
+.candidate-list-page .page-header .subtitle {
+    color: #8c8c8c;
+    font-size: 14px;
+}
+
+.candidate-list-page .filter-card {
+    border-radius: 8px;
+}
+
+.candidate-list-page .table-card {
+    border-radius: 8px;
+}
+
+.candidate-list-page .table-card .ant-card-body {
+    padding: 0;
+}
+
+.candidate-list-page .code-text {
+    font-family: 'SF Mono', 'Consolas', monospace;
+    color: #1890ff;
+    font-weight: 500;
+}
+
+.candidate-list-page .name-text {
+    font-weight: 500;
+    color: #262626;
+}
+
+/* Table styles */
+.candidate-list-page .ant-table-thead>tr>th {
+    background: #fafafa !important;
+    font-weight: 600;
+    color: #595959;
+}
+
+.candidate-list-page .ant-table-row:hover {
+    cursor: pointer;
+}
+
+.candidate-list-page .ant-table-pagination {
+    padding: 12px 16px !important;
+    margin: 0 !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .candidate-list-page .page-header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .candidate-list-page .filter-card .ant-row {
+        flex-direction: column;
+        gap: 12px;
+    }
+}

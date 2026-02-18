@@ -1,0 +1,55 @@
+.reports-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.reports-page .page-header {
+    background: #fff;
+    padding: 20px 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.reports-page .page-header h2 {
+    margin: 0 0 4px 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.report-stat {
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.report-stat:hover {
+    transform: translateY(-4px);
+}
+
+.report-card {
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: none;
+}
+
+.report-card .ant-card-head-title {
+    font-weight: 600;
+}
+
+.score-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.score-bar .score-range {
+    width: 60px;
+    font-weight: 500;
+    font-size: 13px;
+    text-align: right;
+}
+
+.score-bar .ant-progress {
+    flex: 1;
+}
